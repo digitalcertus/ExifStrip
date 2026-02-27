@@ -34,18 +34,5 @@ npm install
 npm run dev
 Open http://localhost:3000 in your browser.
 
-📁 Project structure
-pixelstrip/
-├── app/
-│   ├── layout.tsx          # Root layout & metadata
-│   └── page.tsx            # Main editor page
-├── components/
-│   ├── DropZone.tsx        # Drag & drop upload
-│   ├── ResizePanel.tsx     # Resize controls
-│   └── ExifPanel.tsx       # EXIF viewer & strip toggle
-└── lib/
-    ├── exif.ts             # EXIF read/strip logic (piexifjs)
-    └── resize.ts           # Resize logic (browser-image-compression)
-
 License
 MIT © DigitalCertus
