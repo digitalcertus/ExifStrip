@@ -1,38 +1,51 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+Pixelstrip
 
-## Getting Started
+Resize images and strip EXIF metadata — 100% in your browser. Nothing is uploaded to any server.
 
-First, run the development server:
+Features
 
-```bash
+Resize — quick presets (1920 / 1280 / 800 px) or custom width, with aspect ratio preserved
+EXIF strip — reads and removes all metadata from JPEG files (GPS, camera model, date, lens info…)
+Format conversion — export as JPEG, PNG or WebP
+Quality control — adjustable compression slider
+Size savings — live before/after file size comparison
+100% client-side — your images never leave your browser
+
+
+Privacy first
+When you take a photo with your phone, it quietly embeds data like:
+
+Your exact GPS location
+Device make and model
+Date and time
+Lens and camera settings
+
+Pixelstrip removes all of it before you share or publish your images.
+
+Getting started
+bash# Clone the repo
+git clone https://github.com/your-username/pixelstrip.git
+cd pixelstrip
+
+# Install dependencies
+npm install
+
+# Run in development
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Open http://localhost:3000 in your browser.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+📁 Project structure
+pixelstrip/
+├── app/
+│   ├── layout.tsx          # Root layout & metadata
+│   └── page.tsx            # Main editor page
+├── components/
+│   ├── DropZone.tsx        # Drag & drop upload
+│   ├── ResizePanel.tsx     # Resize controls
+│   └── ExifPanel.tsx       # EXIF viewer & strip toggle
+└── lib/
+    ├── exif.ts             # EXIF read/strip logic (piexifjs)
+    └── resize.ts           # Resize logic (browser-image-compression)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-# ExifStrip
-# ExifStrip
+License
+MIT © DigitalCertus
